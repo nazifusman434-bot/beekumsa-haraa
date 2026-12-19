@@ -1,4 +1,4 @@
-# Beekumsa Har'aa, Milkaa'ina Borii
+## Beekumsa Har'aa, Milkaa'ina Borii
 
 An Afaan Oromo Android learning app with short daily lessons, introductory Islamic knowledge, and reading recommendations.
 
